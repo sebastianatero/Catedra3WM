@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Centro Médico Costa Norte",
+    "slug": "reservas-medicas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {},
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}

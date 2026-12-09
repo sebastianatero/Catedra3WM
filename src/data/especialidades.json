@@ -1,0 +1,7 @@
+[
+  { "id": "medicina-general", "nombre": "Medicina general", "icono": "🩺", "descripcion": "Control y atención integral de adultos" },
+  { "id": "pediatria", "nombre": "Pediatría", "icono": "🧸", "descripcion": "Salud de niños y adolescentes" },
+  { "id": "dermatologia", "nombre": "Dermatología", "icono": "🧴", "descripcion": "Cuidado de la piel, pelo y uñas" },
+  { "id": "traumatologia", "nombre": "Traumatología", "icono": "🦴", "descripcion": "Huesos, articulaciones y lesiones" },
+  { "id": "cardiologia", "nombre": "Cardiología", "icono": "❤️", "descripcion": "Salud del corazón y circulación" }
+]

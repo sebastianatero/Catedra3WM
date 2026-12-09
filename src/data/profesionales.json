@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p1", "nombre": "Dra. Camila Fuentes Rojas", "especialidadId": "medicina-general",
+    "descripcion": "Médica cirujana con 10 años de experiencia en control preventivo y manejo de enfermedades crónicas.",
+    "valorConsulta": 25000, "foto": "https://randomuser.me/api/portraits/women/44.jpg",
+    "diasAtencion": [1, 2, 3, 4, 5], "horarios": ["09:00", "09:30", "10:00", "10:30", "11:00", "15:00", "15:30", "16:00"]
+  },
+  {
+    "id": "p2", "nombre": "Dr. Rodrigo Maldonado Vera", "especialidadId": "medicina-general",
+    "descripcion": "Médico general orientado a la atención familiar, certificados médicos y chequeos de rutina.",
+    "valorConsulta": 24000, "foto": "https://randomuser.me/api/portraits/men/32.jpg",
+    "diasAtencion": [1, 3, 5], "horarios": ["08:30", "09:00", "09:30", "10:00", "14:00", "14:30", "15:00"]
+  },
+  {
+    "id": "p3", "nombre": "Dra. Valentina Soto Aguirre", "especialidadId": "pediatria",
+    "descripcion": "Pediatra con foco en control del niño sano, vacunación y desarrollo infantil.",
+    "valorConsulta": 30000, "foto": "https://randomuser.me/api/portraits/women/65.jpg",
+    "diasAtencion": [1, 2, 4], "horarios": ["09:00", "09:45", "10:30", "11:15", "15:00", "15:45", "16:30"]
+  },
+  {
+    "id": "p4", "nombre": "Dr. Matías Herrera Pino", "especialidadId": "pediatria",
+    "descripcion": "Pediatra especialista en enfermedades respiratorias y alergias en niños y adolescentes.",
+    "valorConsulta": 32000, "foto": "https://randomuser.me/api/portraits/men/46.jpg",
+    "diasAtencion": [2, 3, 5], "horarios": ["10:00", "10:45", "11:30", "12:15", "16:00", "16:45"]
+  },
+  {
+    "id": "p5", "nombre": "Dra. Francisca Araya Campos", "especialidadId": "dermatologia",
+    "descripcion": "Dermatóloga experta en acné, dermatitis y revisión de lunares con dermatoscopía.",
+    "valorConsulta": 38000, "foto": "https://randomuser.me/api/portraits/women/68.jpg",
+    "diasAtencion": [2, 4], "horarios": ["09:00", "09:30", "10:00", "10:30", "11:00", "11:30"]
+  },
+  {
+    "id": "p6", "nombre": "Dr. Sebastián Morales Lagos", "especialidadId": "dermatologia",
+    "descripcion": "Dermatólogo con experiencia en enfermedades de la piel por exposición solar y alopecia.",
+    "valorConsulta": 40000, "foto": "https://randomuser.me/api/portraits/men/75.jpg",
+    "diasAtencion": [1, 3, 5], "horarios": ["14:00", "14:30", "15:00", "15:30", "16:00", "16:30"]
+  },
+  {
+    "id": "p7", "nombre": "Dr. Andrés Castillo Núñez", "especialidadId": "traumatologia",
+    "descripcion": "Traumatólogo especializado en lesiones deportivas, rodilla y hombro.",
+    "valorConsulta": 42000, "foto": "https://randomuser.me/api/portraits/men/52.jpg",
+    "diasAtencion": [1, 2, 4], "horarios": ["08:30", "09:15", "10:00", "10:45", "11:30"]
+  },
+  {
+    "id": "p8", "nombre": "Dra. Paula Contreras Muñoz", "especialidadId": "traumatologia",
+    "descripcion": "Traumatóloga enfocada en columna, cadera y rehabilitación postquirúrgica.",
+    "valorConsulta": 44000, "foto": "https://randomuser.me/api/portraits/women/26.jpg",
+    "diasAtencion": [3, 4, 5], "horarios": ["15:00", "15:45", "16:30", "17:15", "18:00"]
+  },
+  {
+    "id": "p9", "nombre": "Dr. Ignacio Paredes Salinas", "especialidadId": "cardiologia",
+    "descripcion": "Cardiólogo con experiencia en hipertensión, arritmias y test de esfuerzo.",
+    "valorConsulta": 48000, "foto": "https://randomuser.me/api/portraits/men/61.jpg",
+    "diasAtencion": [1, 3], "horarios": ["09:00", "09:40", "10:20", "11:00", "11:40", "12:20"]
+  },
+  {
+    "id": "p10", "nombre": "Dra. Daniela Vargas Ibáñez", "especialidadId": "cardiologia",
+    "descripcion": "Cardióloga especializada en prevención cardiovascular y ecocardiografía.",
+    "valorConsulta": 50000, "foto": "https://randomuser.me/api/portraits/women/12.jpg",
+    "diasAtencion": [2, 4, 5], "horarios": ["14:00", "14:40", "15:20", "16:00", "16:40"]
+  }
+]
